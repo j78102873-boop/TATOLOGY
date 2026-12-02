@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#090812"/>
+  <circle cx="256" cy="256" r="150" fill="#a855f7"/>
+  <path d="M285 125 L285 315 C285 365 220 390 185 350 C150 310 185 260 235 270 L235 180 L365 150 L365 290 C365 340 300 365 265 325" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="450" text-anchor="middle" font-size="42" font-family="Arial" font-weight="bold" fill="#ffffff">TATOLOGY</text>
+</svg>
