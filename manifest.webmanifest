@@ -1,0 +1,22 @@
+{
+  "id": "./TATOLOGY.html",
+  "name": "TATOLOGY — Feel Every Beat",
+  "short_name": "TATOLOGY",
+  "description": "Discover music, artists and playlists.",
+  "start_url": "./TATOLOGY.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090812",
+  "theme_color": "#090812",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
